@@ -460,7 +460,7 @@ export function LandingPage({ onGetStarted, onViewChange }: LandingPageProps) {
             </div>
           </div>
           <div className="mt-8 pt-8 border-t border-slate-700/50 text-center text-gray-400">
-            <p>&copy; 2025 MedSync AI. All rights reserved. Built for RAISE YOUR HACK 2025.</p>
+            <p>&copy; 2026 MedSync AI. All rights reserved. Built for RAISE YOUR HACK 2026.</p>
           </div>
         </div>
       </footer>
